@@ -1,6 +1,6 @@
 mlx==0.32.4
 mlx-vlm==0.8.0
-transformers==5.23.0
+transformers==5.25.0
 huggingface-hub==2.4.0
 xgrammar==0.2.1
 pydantic>=2.13.4,<3
